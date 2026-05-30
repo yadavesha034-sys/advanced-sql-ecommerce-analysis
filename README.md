@@ -39,7 +39,7 @@ This project demonstrates advanced SQL skills by analyzing an e-commerce dataset
 2. Run `data.sql`
 3. Run `advanced_queries.sql`
 
-## 📌 Sample Query
+## Sample Query
 ```sql
 SELECT c.name, SUM(p.price * od.quantity) AS total_spent
 FROM customers c
